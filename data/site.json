@@ -1,0 +1,45 @@
+
+{
+  "businessName": "Daksh IT Solution",
+  "heroTitle": "Technology that moves your business forward.",
+  "heroDescription": "Reliable IT infrastructure, networking and technology support for businesses, institutions and growing teams.",
+  "aboutHeading": "IT made simpler. Business made stronger.",
+  "aboutLead": "We help organizations build, maintain and improve the technology they depend on every day.",
+  "aboutText": "Daksh IT Solution is an IT solutions and services provider based in Dehradun. From network setup and Wi-Fi connectivity to computer systems, CCTV and ongoing maintenance, we focus on dependable solutions that fit your requirements.",
+  "location": "Dehradun, Uttarakhand, India",
+  "email": "Dakshitsolution1@gmail.com",
+  "phone": "9012443388",
+  "services": [
+    {
+      "title": "Networking Solutions",
+      "description": "LAN setup, structured cabling, switches, routers and troubleshooting.",
+      "icon": "⌁"
+    },
+    {
+      "title": "Wi-Fi Solutions",
+      "description": "Wi-Fi access point installation and wireless troubleshooting.",
+      "icon": "◉"
+    },
+    {
+      "title": "CCTV & Security",
+      "description": "Surveillance system installation and maintenance.",
+      "icon": "▣"
+    },
+    {
+      "title": "Computer & Laptop",
+      "description": "Computer supply, installation, upgrades and support.",
+      "icon": "▤"
+    },
+    {
+      "title": "Printer & Peripherals",
+      "description": "Printer setup and technical support.",
+      "icon": "▧"
+    },
+    {
+      "title": "AMC & IT Support",
+      "description": "Ongoing IT maintenance and support.",
+      "icon": "⚙"
+    }
+  ],
+  "gallery": []
+}
