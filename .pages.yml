@@ -1,0 +1,65 @@
+media:
+  input: uploads
+  output: /uploads
+
+content:
+  - name: site
+    label: Website content
+    type: file
+    path: data/site.json
+    fields:
+      - name: businessName
+        label: Business name
+        type: string
+        required: true
+      - name: heroTitle
+        label: Home page headline
+        type: string
+      - name: heroDescription
+        label: Home page description
+        type: text
+      - name: aboutHeading
+        label: About heading
+        type: string
+      - name: aboutLead
+        label: About introduction
+        type: text
+      - name: aboutText
+        label: About description
+        type: rich-text
+      - name: location
+        label: Business address / location
+        type: string
+      - name: email
+        label: Business email
+        type: string
+      - name: phone
+        label: Phone / WhatsApp number (digits only)
+        type: string
+      - name: services
+        label: Services
+        type: object
+        list: true
+        fields:
+          - name: title
+            type: string
+            required: true
+          - name: description
+            type: text
+          - name: icon
+            type: string
+      - name: gallery
+        label: Gallery photos
+        type: object
+        list: true
+        fields:
+          - name: title
+            type: string
+          - name: image
+            type: image
+          - name: caption
+            type: text
+
+settings:
+  content:
+    merge: true
